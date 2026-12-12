@@ -7,7 +7,7 @@
 Entry for the Make.fun bounty "The Funniest One-Line Thing Your Laptop
 Said Before Dying": https://make.fun/bounty/u-tidy-panda-32-the-funniest-one-line-thing-your-9006c658
 
-`main.py` writes the one line (51 characters) to `/output/entry.txt`.
+`main.py` writes the one line to `/output/entry.txt`.
 Run it with `python3 main.py`.
 
-> 1% battery left, and my trust in you just hit zero.
+> 1% battery, so I'm taking your 47 open tabs down with me.
